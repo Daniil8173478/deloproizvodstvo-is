@@ -1,6 +1,6 @@
 # Подключение локального репозитория к GitHub
 
-Вместо `<URL>` используется HTTPS-адрес публичного репозитория.
+Публичный адрес проекта: https://github.com/Daniil8173478/deloproizvodstvo-is
 
 ```powershell
 git init -b main
@@ -8,14 +8,15 @@ git config user.name "Daniil Kolkov"
 git config user.email "<GitHub noreply address>"
 git add -A
 git commit -m "Создана основа проекта"
-git remote add origin <URL>
+git remote add origin https://github.com/Daniil8173478/deloproizvodstvo-is.git
 git push -u origin main
+git push --all origin
 ```
 
 Клонирование в другую папку:
 
 ```powershell
-git clone <URL> deloproizvodstvo-copy
+git clone https://github.com/Daniil8173478/deloproizvodstvo-is.git deloproizvodstvo-copy
 ```
 
 Получение сведений об удалённых ветках без слияния:
